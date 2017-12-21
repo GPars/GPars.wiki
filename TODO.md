@@ -1,5 +1,3 @@
-# TODO
-
 This page is a collection of things that need doing to GPars.
 
 The primary focus is to get a GPars 2.0 release.
