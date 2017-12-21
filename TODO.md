@@ -14,10 +14,12 @@ not associated with the `ParalleArray` to see what can be done given the change 
 
 The build needs setting up so as to make a release to Maven Central via Bintray.
 
-Thought needs to be put towards making GPars a module in the JDK9 sense.
+Thought needs to be put towards making GPars a module in the JDK9 sense. 
 
 The extant issues need triaging to see if they can be fixed, turned into a fixable thing, or removed.
 
 Have to decide if projects are worth using.
 
 Add new issues as small things are discovered.
+
+The documentation needs updating for all the changes.
