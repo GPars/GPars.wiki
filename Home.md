@@ -2,4 +2,4 @@ Welcome to the GPars wiki!
 
 This is just a placeholder :-)
 
-A [TODO] is being built up.
+A [TODO](TODO.md) is being built up.
