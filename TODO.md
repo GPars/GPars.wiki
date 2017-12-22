@@ -4,6 +4,8 @@ The primary focus is to get a GPars 2.0 release.
 
 The base version of JDK for GPars 2.0 is JDK8.
 
+Check to see if there are any tests that are commented out that should not be especially if they then fail.
+
 Make all the current failing tests pass. The removal of the `ParallelArray` class has meant that some GPars API
 implementation has been commented out, some deleted, and some is left with failing tests. Decisions needed
 are: which API feature to remove permanently, and which to reimplement using `Streams`.
