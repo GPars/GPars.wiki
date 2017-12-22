@@ -2,9 +2,9 @@ Welcome to the GPars wiki!
 
 This is just a placeholder :-)
 
-A TODO is being built up.
+A TODO for the codease is being built up on a separate page.
 
-## Documentation
+## Documentation TODO
 
 * identify missing/mis-placed documentation updates for v2.0
 * update github gpars/website repo with latest bits
