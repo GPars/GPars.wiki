@@ -27,3 +27,5 @@ Have to decide if projects are worth using.
 Add new issues as small things are discovered.
 
 The documentation needs updating for all the changes.
+
+withPool() appears to introduce a parallel property but this fails. cf. src/test/groovy/groovyx/gpars/MapReduceSpockTest.groovy in the repository.
