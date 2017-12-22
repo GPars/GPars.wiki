@@ -4,8 +4,6 @@ The primary focus is to get a GPars 2.0 release.
 
 The base version of JDK for GPars 2.0 is JDK8.
 
-Decide whether to move all the code to being Java or Groovy with judicious use of @StaticCompile.
-
 Make all the current failing tests pass. The removal of the `ParallelArray` class has meant that some GPars API
 implementation has been commented out, some deleted, and some is left with failing tests. Decisions needed
 are: which API feature to remove permanently, and which to reimplement using `Streams`.
@@ -13,6 +11,10 @@ are: which API feature to remove permanently, and which to reimplement using `St
 There needs to be a review of all the actor, dataflow, active objects, etc. code, i.e. everything in GPars
 not associated with the `ParalleArray` to see what can be done given the change of base version of JDK from
 7 to 8.
+
+Need to review all the utils and remove as much as possible.
+
+All code needs checking to see if it old code and there are new idioms to replace them.
 
 The build needs setting up so as to make a release to Maven Central via Bintray.
 
