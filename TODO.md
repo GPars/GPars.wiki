@@ -30,6 +30,8 @@ Have to decide if projects are worth using.
 
 Add new issues as small things are discovered.
 
+Sort out the GParsPool, GParsExecutorsPool, ForkJoinPool, and ParallelEnhancer given the removal of the underlying ParallelArray.  
+
 The documentation needs updating for all the changes.
 
 withPool() appears to introduce a parallel property but this fails. cf. src/test/groovy/groovyx/gpars/MapReduceSpockTest.groovy in the repository.
